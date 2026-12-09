@@ -232,8 +232,8 @@ Automated analysis of Instagram profiles using machine learning and web scraping
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,40:0d0d1a,70:12102a,100:0a0a0f&height=120&section=footer&animation=fadeIn"/>
-
 <sub>"Confie no Senhor de todo o seu coração e não se apoie em seu próprio entendimento." – Provérbios 3:5</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,40:0d0d1a,70:12102a,100:0a0a0f&height=120&section=footer&animation=fadeIn"/>
 
 </div>
