@@ -91,7 +91,7 @@ Full-stack management system for poultry operations: batches, inventory, expense
 
 A lightweight workspace for managing clients, one-time, installment and recurring billing, expenses and domain renewals, with alerts, without relying on scattered spreadsheets. Tested with Vitest and Playwright, with CI on GitHub Actions.
 
-`Next.js` `TypeScript` `Tailwind` `Supabase` `Vitest` `Playwright`
+`Next.js` `TypeScript` `Tailwind` `Vitest` `Playwright`
 
 <a href="https://fatelight-alpha.vercel.app/">Open Live App →  </a> or
 <a href="https://github.com/RDEsley/Fate-Light">Explore repository →  </a>
