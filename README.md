@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,25:0d0d1a,50:12102a,75:0d0d1a,100:0a0a0f&height=250&section=header&text=Richard%20Esley&fontSize=78&fontColor=e2d9f3&fontAlignY=42&animation=fadeIn&desc=Full%20Stack%20Developer%20%E2%80%A2%20Product%20Builder%20%E2%80%A2%20Freelancer&descAlignY=64&descSize=17&descColor=9d77e8" />
 
-<a href="https://richardesley-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-richardesley.dev-9d77e8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a0f" /></a>&nbsp;
+<a href="https://richardesley.dev/"><img src="https://img.shields.io/badge/Portfolio-richardesley.dev-9d77e8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a0f" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/richardesley"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0f" /></a>&nbsp;
 <a href="mailto:richardesleyso@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-c084fc?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0f" /></a>
 
@@ -21,7 +21,7 @@ Name        Richard Esley
 Role        Full Stack Developer
 Work        Freelance Full Stack Developer @ Fate Eight Tech
 Location    Brasília, Brazil
-Education   B.Sc. Computer Science @ CEUB (graduating Dec 2026)
+Education   B.Sc. Computer Science @ CEUB (graduated Dec 2026)
 
 Focus       Product Development • Full Stack Engineering • UI/UX • Automation
 Building    Evolyn Core Quest — gamified personal evolution ecosystem
@@ -177,7 +177,7 @@ Automated analysis of Instagram profiles using machine learning and web scraping
 ## `> git log --milestones`
 
 ```text
-2026  🎓  Finishing Computer Science at CEUB (Dec 2026)
+2026  🎓  Completed Computer Science at CEUB (Dec 2026)
 2026  🐉  Creating Lost Sky Dragon — original game & book
 2026  🚀  Building Evolyn Core Quest
 2026  💰  Shipped Fate Light
@@ -217,7 +217,7 @@ Automated analysis of Instagram profiles using machine learning and web scraping
 
 <br/>
 
-<a href="https://richardesley-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-View_My_Work-9d77e8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a0f"/></a>&nbsp;
+<a href="https://richardesley.dev/"><img src="https://img.shields.io/badge/Portfolio-View_My_Work-9d77e8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a0f"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/richardesley"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0f"/></a>&nbsp;
 <a href="mailto:richardesleyso@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-c084fc?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0f"/></a>
 
