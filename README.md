@@ -76,7 +76,7 @@ A mobile-first platform combining training, routines, meals, XP, streaks, friend
 
 Full-stack management system for poultry operations: batches, inventory, expenses, users, permissions, dashboards and financial analysis. I was the technical lead of a 5-person team, working with Scrum and CI/CD.
 
-`React` `Node.js` `Supabase` `RBAC` `CI/CD`
+`React` `Node.js` `Express` `PostgreSQL` `RBAC` `CI/CD`
 
 <a href="https://granjamultcore.com.br/">granjamultcore.com.br →</a>
 
@@ -90,7 +90,7 @@ Full-stack management system for poultry operations: batches, inventory, expense
 
 **Operations & financial management for freelancers**
 
-A lightweight workspace for managing clients, one-time, installment and recurring billing, expenses and domain renewals, with alerts, without relying on scattered spreadsheets. Tested with Vitest and Playwright, with CI on GitHub Actions.
+A lightweight workspace for managing clients, one-time, installment and recurring billing, expenses and domain renewals, with alerts and an AI assistant that looks up and creates records. Tested with Vitest and Playwright, with CI on GitHub Actions.
 
 `Next.js` `TypeScript` `Tailwind` `Vitest` `Playwright`
 
@@ -102,12 +102,13 @@ A lightweight workspace for managing clients, one-time, installment and recurrin
 
 ### 🧠 InstaAnalytics
 
-**Social analytics + intelligent processing**
+**Instagram analytics for public profiles**
 
-Automated analysis of Instagram profiles using machine learning and web scraping, connecting a React frontend to a Node.js backend. Built with a 3-person team that I led. It was my first academic project.
+Ranks posts by engagement and finds the best day, time, hashtags and formats, with recommendations and CSV/JSON export. Data collection with Apify, login with Better Auth. Built with a 3-person team that I led. It was my first academic project.
 
-`React` `Node.js` `Python` `Machine Learning` `Web Scraping`
+`Next.js` `React` `TypeScript` `PostgreSQL` `Apify`
 
+<a href="https://insta-analytics.vercel.app/">Open Live App →  </a> or
 <a href="https://github.com/RDEsley/InstaAnalytics">Explore repository →</a>
 
 </td>
