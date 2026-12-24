@@ -21,7 +21,7 @@ Name        Richard Esley
 Role        Full Stack Developer
 Work        Freelance Full Stack Developer @ Fate Eight Tech
 Location    Brasília, Brazil
-Education   B.Sc. Computer Science @ CEUB (graduated Dec 2026)
+Education   B.Sc. in Computer Science, CEUB (graduated Dec 2026)
 
 Focus       Product Development • Full Stack Engineering • UI/UX • Automation
 Building    Evolyn Core Quest — gamified personal evolution ecosystem
@@ -32,7 +32,7 @@ Data        PostgreSQL • Supabase • MongoDB
 Infra       Docker • AWS • GitHub Actions • Vercel
 Quality     Vitest • Playwright • CI/CD
 
-Status      Open to Junior / Internship Software Engineering roles
+Status      Computer Science graduate, open to remote contract (PJ) and junior roles
 Fun Fact    Violinist & Violist 🎻
 ```
 
@@ -60,11 +60,12 @@ I build complete digital products — from the first interface to backend archit
 
 **Gamified personal evolution ecosystem**
 
-A mobile-first platform combining training, routines, XP, streaks, rankings, reminders and progression mechanics into one connected experience. Ships as a PWA with push notifications, and uses Capacitor for Android and iOS.
+A mobile-first platform combining training, routines, meals, XP, streaks, friends rankings and collectible pets into one connected experience. Works offline and syncs later, sends push notifications, and uses Capacitor for Android and iOS. **The source code is now public.**
 
-`TypeScript` `React` `Vite` `Supabase` `PWA` `Capacitor`
+`TypeScript` `React` `Vite` `Node.js` `Express` `PostgreSQL` `Capacitor`
 
-<a href="https://evolyn-core-quest.vercel.app/">Open Live App →</a><br/>
+<a href="https://evolyn-core-quest.vercel.app/">Open Live App →  </a> or
+<a href="https://github.com/RDEsley/Evolyn-Core-Quest">Explore repository →  </a>
 
 </td>
 <td width="50%" valign="top">
@@ -177,13 +178,13 @@ Automated analysis of Instagram profiles using machine learning and web scraping
 ## `> git log --milestones`
 
 ```text
-2026  🎓  Completed Computer Science at CEUB (Dec 2026)
+2026  🎓  Graduated in Computer Science at CEUB (Dec 2026)
 2026  🐉  Creating Lost Sky Dragon — original game & book
-2026  🚀  Building Evolyn Core Quest
+2026  🔓  Made the Evolyn Core Quest source code public
 2026  💰  Shipped Fate Light
 2026  🐔  Shipped Granja Mult Core
-2025  💼  Started working as a freelance Full Stack Developer
 2026  🌐  Built distributed systems projects
+2025  💼  Started working as a freelance Full Stack Developer
 2025  📸  Developed InstaAnalytics
 2025  🤖  Worked on SASens AI
 2024  🎓  Completed Technical Degree in IT
@@ -213,7 +214,7 @@ Automated analysis of Instagram profiles using machine learning and web scraping
 
 ### 🟢 Open to Software Engineering opportunities
 
-**Full Stack Development · Frontend · UI/UX · Backend · Junior Software Engineering · Internship**
+**Full Stack Development · Frontend · UI/UX · Backend · Remote Contract (PJ) · Junior Software Engineering**
 
 <br/>
 
