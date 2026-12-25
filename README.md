@@ -76,6 +76,8 @@ A mobile-first platform combining training, routines, meals, XP, streaks, friend
 
 Full-stack management system for poultry operations: batches, inventory, expenses, users, permissions, dashboards and financial analysis. I was the technical lead of a 5-person team, working with Scrum and CI/CD.
 
+🏆 **Winner of the UniCEUB Featured Project Award (2/2026), Innovation category**
+
 `React` `Node.js` `Express` `PostgreSQL` `RBAC` `CI/CD`
 
 <a href="https://granjamultcore.com.br/">granjamultcore.com.br →</a>
@@ -183,6 +185,7 @@ Ranks posts by engagement and finds the best day, time, hashtags and formats, wi
 2026  🐉  Creating Lost Sky Dragon — original game & book
 2026  🔓  Made the Evolyn Core Quest source code public
 2026  💰  Shipped Fate Light
+2026  🏆  Won the UniCEUB Featured Project Award (Innovation) with Granja Mult Core
 2026  🐔  Shipped Granja Mult Core
 2026  🌐  Built distributed systems projects
 2025  💼  Started working as a freelance Full Stack Developer
