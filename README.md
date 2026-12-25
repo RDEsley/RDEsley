@@ -104,7 +104,7 @@ A lightweight workspace for managing clients, one-time, installment and recurrin
 
 **Instagram analytics for public profiles**
 
-Ranks posts by engagement and finds the best day, time, hashtags and formats, with recommendations and CSV/JSON export. Data collection with Apify, login with Better Auth. Built with a 3-person team that I led. It was my first academic project.
+Ranks posts by engagement and finds the best day, time, hashtags and formats, with recommendations and CSV/JSON export. Data collection with Apify, login with Better Auth. Built with a 3-person team that I led. Completed as Integrator Project I at CEUB.
 
 `Next.js` `React` `TypeScript` `PostgreSQL` `Apify`
 
@@ -186,8 +186,8 @@ Ranks posts by engagement and finds the best day, time, hashtags and formats, wi
 2026  🐔  Shipped Granja Mult Core
 2026  🌐  Built distributed systems projects
 2025  💼  Started working as a freelance Full Stack Developer
-2025  📸  Developed InstaAnalytics
-2025  🤖  Worked on SASens AI
+2025  📸  Completed InstaAnalytics (CEUB Integrator Project I)
+2025  🤖  Completed SASens AI (CEUB Integrator Project I)
 2024  🎓  Completed Technical Degree in IT
 ```
 
